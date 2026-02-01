@@ -29,3 +29,10 @@ The application calculates Body Mass Index (BMI), categorizes health status, sto
 
 ---
 
+## 📸 Preview 
+
+![BMI Calculator App](assets/1.png)
+![BMI Calculator App](assets/2.png)
+![BMI Calculator App](assets/3.png)
+
+
